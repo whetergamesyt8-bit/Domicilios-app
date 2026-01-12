@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Proyecto Domicilio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+
+    <div class="container">
+        <!-- Cuadro de Login -->
+        <div class="box" id="login-box">
+            <h2>Iniciar Sesión</h2>
+            <form id="login-form">
+                <input type="email" id="login-correo" placeholder="Correo" required>
+                <input type="password" id="login-contraseña" placeholder="Contraseña" required>
+                <button type="submit">Enviar</button>
+            </form>
+            <div class="toggle" onclick="mostrarRegistro()">¿No tienes cuenta? <span>Regístrate</span></div>
+        </div>
+
+        <!-- Cuadro de Registro -->
+        <div class="box oculto" id="register-box">
+            <h2>Registrarse</h2>
+            <form id="register-form">
+                <input type="text" id="reg-nombre" placeholder="Nombre" required>
+                <input type="email" id="reg-correo" placeholder="Correo" required>
+                <input type="password" id="reg-contraseña" placeholder="Contraseña" required>
+                <button type="submit">Registrar</button>
+            </form>
+            <div class="toggle" onclick="mostrarLogin()">¿Ya tienes cuenta? <span>Inicia sesión</span></div>
+        </div>
+
+        <!-- Cuadro de mensajes (común para login y registro) -->
+        <div id="mensaje"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

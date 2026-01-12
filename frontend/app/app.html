@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>App de Domicilios</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+    <header>
+        <h1>Gestión de Domicilios</h1>
+        <div class="acciones">
+
+            <button onclick="reiniciarApp()">Reiniciar</button>
+            <button onclick="cerrarSesion()">Cerrar sesión</button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Formulario para registrar un domicilio -->
+        <section id="registro">
+            <h2>Registrar domicilio</h2>
+            <form id="form-domicilio">
+                <label>Cliente:</label>
+                <input type="text" id="cliente" required>
+
+                <label>Valor:</label>
+                <input type="number" id="valor" required>
+
+                <label>Método de pago:</label>
+                <select id="metodo_pago" required>
+                    <option value="efectivo">Efectivo</option>
+                    <option value="datafono">Datafono</option>
+                    <option value="transferencia">Transferencia</option>
+                    <option value="pendiente">Pendiente</option>
+                </select>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+
+        <!-- Lista de domicilios registrados -->
+        <section id="lista">
+            <h2>Domicilios del día</h2>
+            <ul id="domicilios"></ul>
+        </section>
+    </main>
+
+    <!-- Modal de confirmación -->
+    <div id="modal-reinicio" class="modal">
+        <div class="modal-contenido">
+            <h3>¿Estás seguro de reiniciar el programa?</h3>
+            <p>Los datos guardados en la base de datos no se perderán.</p>
+            <div class="modal-botones">
+                <button onclick="confirmarReinicio()">Aceptar</button>
+                <button onclick="cerrarModal()">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="funciones.js"></script>
+</body>
+
+</html>
